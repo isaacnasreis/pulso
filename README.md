@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pulso — O Organismo Digital
 
-## Getting Started
+"Pulso" não é um website, interface ou jogo. É uma entidade sensível e uma obra digital imersiva. 
+Trata-se de um experimento onde a interação do usuário não atua como controle de uma máquina, mas como a influência sobre o sistema nervoso de um organismo.
 
-First, run the development server:
+## Conceito
+
+O sistema reage ao usuário como um corpo:
+- **Possui memória emocional e trauma residual:** A entidade acumula tensão através dos seus movimentos e tem dificuldade em retornar ao estado de relaxamento total se foi muito agitada.
+- **Falhas Biológicas:** Apresenta micro falhas, batidas fantasmas (arritmia), e clipagem emocional gerada processualmente.
+- **Distorção Sensorial:** O espaço visual "respira", as cores vazam conforme o batimento e o cursor é substituído pela "intuição" através de um rastro difuso.
+- **Sincronia Final:** Com o tempo de interação, o organismo aumenta seu nível de "intimidade" com você. A narrativa se torna mais invasiva até um momento catártico de silêncio e sincronia absolutos.
+
+## Arquitetura (Engines)
+
+O projeto é separado em "órgãos" que processam estímulos diferentes:
+- **Emotion Engine (`EmotionEngine.ts`):** O sistema nervoso central. Calcula inércia, tensão, intimidade e converte movimento em BPM rítmico, guiando todo o resto.
+- **Audio Engine (`AudioEngine.ts`):** Sintetizador procedural usando `Tone.js`. Emite batimentos e ruídos respiratórios (pink noise) dinâmicos.
+- **Visual Engine (`VisualEngine.tsx`):** Renderiza o Void vivo via `<canvas>`. Lida com os rastros de calor cromático e Pixel Decay (corrupção pixelada).
+- **Narrative Engine (`NarrativeEngine.tsx`):** Manipula e destrói tipografia utilizando `framer-motion`, baseando-se na tensão atual.
+
+## Como Executar
+
+Este projeto foi criado com [Next.js](https://nextjs.org/) e React 19.
+
+Para inicializar localmente:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Abra [http://localhost:3000](http://localhost:3000) com o seu navegador, coloque os fones de ouvido e **toque para sentir**.
